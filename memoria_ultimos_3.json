@@ -1,6 +1,44 @@
 [
   {
+<<<<<<< HEAD
     "hora": "19:29:35",
+=======
+    "hora": "16:57:53",
+    "oraciones": [
+      "Si hace calor, entonces prendo el ventilador",
+      "Si ahorro energía, entonces no prendo el ventilador",
+      "Hace calor y ahorro energía"
+    ],
+    "formulas": [
+      "R1: p → q",
+      "R2: r → ¬q",
+      "R3: p ∧ r"
+    ],
+    "ultimos_3_nodos": [
+      "N4[q]",
+      "N5[¬r]",
+      "N6[¬q]"
+    ],
+    "resumen_resultado": "INSATISFACIBLE (Todas ✕)"
+  },
+  {
+    "hora": "17:38:50",
+    "oraciones": [
+      "si hace calor y hace frio, entonces llueve"
+    ],
+    "formulas": [
+      "R1: (p ∧ q) → r"
+    ],
+    "ultimos_3_nodos": [
+      "N3[r]",
+      "N4[¬p]",
+      "N5[¬q]"
+    ],
+    "resumen_resultado": "SAT (Modelo 1: p = F, q = V/F (libre), r = V/F (libre)   |   Modelo 2: p = V/F (libre), q = F, r = V/F (libre)   |   Modelo 3: p = V/F (libre), q = V/F (libre), r = V)"
+  },
+  {
+    "hora": "17:39:30",
+>>>>>>> 73dd510d27957bb03e855aa65b0720ffb3854e7b
     "oraciones": [
       "Si es de día, entonces voy a trabajar",
       "Si llueve, entonces no voy a trabajar",
@@ -17,6 +55,7 @@
       "N5[¬q]"
     ],
     "resumen_resultado": "SAT (Modelo 1: p = V, q = V, r = F)"
+<<<<<<< HEAD
   },
   {
     "hora": "19:31:22",
@@ -59,5 +98,7 @@
       "N11[u]"
     ],
     "resumen_resultado": "SAT (Modelo 1: p = V/F (libre), q = V, r = V, s = F, t = V, u = V)"
+=======
+>>>>>>> 73dd510d27957bb03e855aa65b0720ffb3854e7b
   }
 ]
